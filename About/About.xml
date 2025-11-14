@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <packageId>wr.LessFilthyCats</packageId>
+    <modVersion>0.1</modVersion>
+    <name>Less Filthy Cats</name>
+    <author>wuphonsreach</author>
+    <url>https://github.com/WuphonsReach/rimworld-Less-Filthy-Cats</url>
+    <supportedVersions>
+        <li>1.6</li>
+    </supportedVersions>
+    <modDependencies>
+        <!-- no hard dependencies -->
+    </modDependencies>
+    <loadAfter>
+        <li>VanillaExpanded.VanillaAnimalsExpanded</li>
+    </loadAfter>
+    <description>
+Because cats should create less filth than dogs in Rimworld.
+    </description>
+</ModMetaData>
