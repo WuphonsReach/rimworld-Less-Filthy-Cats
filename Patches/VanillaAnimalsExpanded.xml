@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <!--
+    <name>Vanilla Animals Expanded</name>
+    <packageId>VanillaExpanded.VanillaAnimalsExpanded</packageId>
+
+    NOTE: PatchOperationFindMod matches on the <name> value from the About.xml file, not the <packageId> value.
+
+    If AEXP ever adds FilthRate to any of these, we'll see errors and will have to switch to PatchOperationReplace for those.  Likely with a slightly different xpath.
+
+    We might be able to crib how to do this from from Hawkwood.FloorsAreAlmostWorthless.
+
+    <Operation Class="PatchOperationConditional">
+        <xpath>/Defs/TerrainDef[boolean(statBases)]/statBases[boolean(MarketValue)]
+            | /Defs/TerrainTemplateDef[boolean(statBases)]/statBases[boolean(MarketValue)]</xpath>
+        <match Class="PatchOperationReplace">
+            <xpath>/Defs/TerrainDef[boolean(statBases)]/statBases[boolean(MarketValue)]/MarketValue
+                | /Defs/TerrainTemplateDef[boolean(statBases)]/statBases[boolean(MarketValue)]/MarketValue</xpath>
+            <value>
+                <MarketValue>0</MarketValue>
+            </value>
+        </match>
+    </Operation>
+
+    -->
+    <Operation Class="PatchOperationFindMod">
+        <mods>
+            <li>Vanilla Animals Expanded</li>
+        </mods>
+        <match Class="PatchOperationSequence">
+            <operations>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="AEXP_CatAbyssinian"]/statBases</xpath>
+                    <value>
+                        <FilthRate>0.5</FilthRate>
+                    </value>
+                </li>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="AEXP_CatBengal"]/statBases</xpath>
+                    <value>
+                        <FilthRate>0.5</FilthRate>
+                    </value>
+                </li>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="AEXP_CatBritishShorthair"]/statBases</xpath>
+                    <value>
+                        <FilthRate>0.5</FilthRate>
+                    </value>
+                </li>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="AEXP_CatMaineCoon"]/statBases</xpath>
+                    <value>
+                        <FilthRate>0.5</FilthRate>
+                    </value>
+                </li>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="AEXP_CatMunchkin"]/statBases</xpath>
+                    <value>
+                        <FilthRate>0.5</FilthRate>
+                    </value>
+                </li>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="AEXP_CatNorwegianForest"]/statBases</xpath>
+                    <value>
+                        <FilthRate>0.5</FilthRate>
+                    </value>
+                </li>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="AEXP_CatPersian"]/statBases</xpath>
+                    <value>
+                        <FilthRate>0.5</FilthRate>
+                    </value>
+                </li>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="AEXP_CatSiamese"]/statBases</xpath>
+                    <value>
+                        <FilthRate>0.5</FilthRate>
+                    </value>
+                </li>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="AEXP_CatSomali"]/statBases</xpath>
+                    <value>
+                        <FilthRate>0.5</FilthRate>
+                    </value>
+                </li>
+                <li Class="PatchOperationAdd">
+                    <xpath>Defs/ThingDef[defName="AEXP_CatSphynx"]/statBases</xpath>
+                    <value>
+                        <FilthRate>0.5</FilthRate>
+                    </value>
+                </li>
+            </operations>
+        </match>
+    </Operation>
+</Patch>
